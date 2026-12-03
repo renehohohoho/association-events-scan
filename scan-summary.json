@@ -1,30 +1,30 @@
 {
-  "scan_date": "2026-11-25",
-  "window_end": "2027-01-06",
-  "assoc_free": 5,
-  "library_free": 72,
-  "new_count": 53,
+  "scan_date": "2026-12-03",
+  "window_end": "2027-01-14",
+  "assoc_free": 3,
+  "library_free": 68,
+  "new_count": 38,
   "new_titles": [
-    "PE300 – Journey to P.Eng",
-    "Human Risk Management for Engineers: Stopping AI-Enabled Phishing and Social Engineering",
-    "ASQ 1128- Quality & Innovation in the Food Packaging Industry",
-    "ASQ Phoenix Program December 10, 2026: QMSR Impacts: From Functional to Systems Thinking",
-    "Creative Writing",
-    "The Art of DJ-ing",
     "Wellness Recovery Action Plan (WRAP) - Hope + Me",
     "Wellness Recovery Action Plan (WRAP)",
-    "Wellness Recovery Action Plan (WRAP) for Healthy Aging",
-    "Word Basics 3: Basic Resumes with Word",
-    "Why Civic Innovation Matters: Using Data & AI",
     "Nia Circle of Care",
     "Family Connections: Workshops for Social & Family Support",
     "Python Essentials 1 Learning Circle",
     "Writers Collective of Canada (WCC): Community Writing Workshop",
     "Community Writing Workshop",
     "Sanko Speaks",
-    "Apple Devices for Beginners",
-    "Coding with Python I",
-    "Human Connection 101 Workshop for Seniors"
+    "Creative Writing",
+    "LSP: Diabetes Information Session",
+    "Excel Basics 2: Do More with your Data",
+    "Hackathon: AI for Digital Rights",
+    "3D Design with Onshape",
+    "Artists and Entrepreneurs: How to Build a Personal Networking Circle",
+    "Creative Writing Club",
+    "Introduction to 3D Printing",
+    "Culture & Technology Book Club: End Times by Peter Turchin",
+    "Dystopia Nonfiction Book Club: Dying of Whiteness",
+    "Coding with Python",
+    "Coding with Python I"
   ],
   "failures": [
     "asq.org/conferences 回 403（Cloudflare），本輪未覆蓋",
@@ -35,10 +35,10 @@
     "LPL 線上場：頁面已渲染但未見 Virtual／Zoom／Online 字樣，本輪無符合線上活動"
   ],
   "asq_stats": {
-    "listed": 88,
-    "detail_checked": 62,
+    "listed": 94,
+    "detail_checked": 69,
     "free": 3,
-    "paid": 7,
-    "unpriced": 23
+    "paid": 8,
+    "unpriced": 30
   }
 }
