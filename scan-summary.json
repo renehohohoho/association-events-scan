@@ -1,33 +1,34 @@
 {
-  "scan_date": "2026-12-03",
-  "window_end": "2027-01-14",
+  "scan_date": "2026-12-09",
+  "window_end": "2027-01-20",
   "assoc_free": 3,
-  "library_free": 68,
-  "new_count": 38,
+  "library_free": 48,
+  "new_count": 21,
   "new_titles": [
-    "Wellness Recovery Action Plan (WRAP) - Hope + Me",
+    "Certified Quality Auditor training",
+    "AI for Seniors",
+    "Computers for Beginners 5: Use Windows",
     "Wellness Recovery Action Plan (WRAP)",
     "Nia Circle of Care",
-    "Family Connections: Workshops for Social & Family Support",
-    "Python Essentials 1 Learning Circle",
     "Writers Collective of Canada (WCC): Community Writing Workshop",
     "Community Writing Workshop",
     "Sanko Speaks",
-    "Creative Writing",
-    "LSP: Diabetes Information Session",
-    "Excel Basics 2: Do More with your Data",
-    "Hackathon: AI for Digital Rights",
-    "3D Design with Onshape",
-    "Artists and Entrepreneurs: How to Build a Personal Networking Circle",
-    "Creative Writing Club",
-    "Introduction to 3D Printing",
-    "Culture & Technology Book Club: End Times by Peter Turchin",
-    "Dystopia Nonfiction Book Club: Dying of Whiteness",
-    "Coding with Python",
-    "Coding with Python I"
+    "AI At Home: No Cloud, No Account",
+    "AI, Our Community and What Happens Next",
+    "The SciFi and Fantasy Book Club",
+    "Excel Basics II",
+    "Improv For Wellness & Belonging",
+    "S. Walter Stewart Fiction Book Club",
+    "Introduction to Python",
+    "Leaside Non-Fiction Book Club",
+    "The Birth of Modern Forensics – 1910-1940",
+    "Health Support Table with SCHC",
+    "Seniors' Social - Silent Book Club",
+    "Book Club: Butter Honey Pig Bread"
   ],
   "failures": [
     "asq.org/conferences 回 403（Cloudflare），本輪未覆蓋",
+    "OACETT 頁面抓取失敗：HTTPSConnectionPool(host='oacett.org', port=443): Max retries exceeded with url: /professional-development/cpd-workshops-webinars (Caused by ConnectTimeoutError(<HTTPSConnection(host='oacett.org', port=443) at 0x79e84dae4310>, 'Connection to oacett.org timed out. (connect timeout=45)'))",
     "CTTAM https://cttam.com/ 抓取失敗：('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
     "CTTAM https://cttam.com/event 抓取失敗：('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
     "CTTAM https://cttam.com/archives/category/news 抓取失敗：('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
@@ -35,10 +36,10 @@
     "LPL 線上場：頁面已渲染但未見 Virtual／Zoom／Online 字樣，本輪無符合線上活動"
   ],
   "asq_stats": {
-    "listed": 94,
-    "detail_checked": 69,
+    "listed": 89,
+    "detail_checked": 64,
     "free": 3,
-    "paid": 8,
-    "unpriced": 30
+    "paid": 6,
+    "unpriced": 23
   }
 }
