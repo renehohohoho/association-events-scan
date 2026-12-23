@@ -1,83 +1,48 @@
 # 專業協會活動報告：2026 年 11–12 月可參加場次
 
-- 掃描日期：2026-12-16（三，多倫多時間）
-- 涵蓋區間：2026-12-16（三）～ 2027-01-27（三），未來 6 週
+- 掃描日期：2026-12-23（三，多倫多時間）
+- 涵蓋區間：2026-12-23（三）～ 2027-02-03（三），未來 6 週
 - 掃描模式：GitHub Actions 自動掃描（每週三 13:17 UTC）
 - 來源：協會＝GitHub Actions 自動掃描（ASQ 行事曆、OACETT、OSPE、CTTAM 公開頁）；圖書館＝同流程直掃（TPL 活動清單、Mississauga 圖書館作者講座＋活動頁、LPL 線上場）
 - 篩選方向：MedTech／品質管理／ISO 13485、工程技術認證（C.Tech.）、AI／R&D、工程相關（工程實務、工程職涯、工程技術主題；優先製造／製程／生醫／系統／可靠度／品質工程）、多倫多／安大略實體或線上活動
 - 費用偏好：只列免費活動（付費一律不列，僅在「備查」提及相關但付費者）
 - 使用者背景：多倫多 MedTech 產業 Disposable Device Technician；ASQ CSSGB 持證人；OACETT、OSPE、CTTAM 會員；考取 OACETT C.Tech. 中；P.Eng（PEO）路徑規劃中；職涯目標轉往 MedTech R&D 或 AI engineering
 
-## 本輪新增／變動（2026-12-16，GitHub Actions 自動掃描）
+## 本輪新增／變動（2026-12-23，GitHub Actions 自動掃描）
 
 - 新增免費：
-  - 「Better Systems, Better Results: What is a Quality Management System & What it Means for You」（1/5（二），asq，線上）
-  - 「Finding the Best Recipe Faster: DOE and Bayesian Optimization in Manufacturing」（1/21（四），ospe，線上）
-  - 「How to Be a Quality Professional」（1/27（三），asq，線上）
-  - 「Writers Collective of Canada (WCC): Community Writing Workshop」（12/16（三），tpl，實體（分館待確認））
-  - 「Community Writing Workshop」（12/22（二），tpl，實體（分館待確認））
+  - 「Human Risk Management for Engineers: Stopping AI-Enabled Phishing and Social Engineering」（1/28（四），ospe，線上）
+  - 「Writers Collective of Canada (WCC): Community Writing Workshop」（12/23（三），tpl，實體，Bloor/Gladstone）
+  - 「Community Writing Workshop」（12/29（二），tpl，實體（分館待確認））
 - 已結束（移出待參加清單）：
-  - ASQ 1128- Quality & Innovation in the Food Packaging Industry（2026-12-10）
-  - ASQ Phoenix Program December 10, 2026: QMSR Impacts: From Functional to Systems Thinking（2026-12-10）
-  - Interview Preparation and Mock Interview Practice（2026-12-10）
-  - Creative Writing（2026-12-10）
-  - AI for Seniors（2026-12-10）
-  - Computers for Beginners 5: Use Windows（2026-12-10）
-  - Library Social Spot : Bone Health 101（2026-12-10）
-  - Rainbow Seniors’ Social: Coming Out 2SLGBTQ+, Letters to my Younger Self with Debra Anderson（2026-12-10）
-  - Coding with Python II（2026-12-10）
-  - The Real Dirt on Beauty Products（2026-12-10）
-  - LSP: Diabetes Information Session（2026-12-11）
-  - Excel Basics 2: Do More with your Data（2026-12-11）
-  - Hackathon: AI for Digital Rights（2026-12-12）
-  - Wellness Recovery Action Plan (WRAP)（2026-12-12）
-  - Nia Circle of Care（2026-12-12）
-  - 3D Design with Onshape（2026-12-12）
-  - Creative Writing Club（2026-12-12）
-  - Culture & Technology Book Club: End Times by Peter Turchin（2026-12-14）
-  - Dystopia Nonfiction Book Club: Dying of Whiteness（2026-12-14）
-  - Coding with Python（2026-12-14）
-  - Writers Collective of Canada (WCC): Community Writing Workshop（2026-12-14）
-  - Community Writing Workshop（2026-12-15）
-  - Canadian Council of the Blind Book Club（2026-12-16）
-  - Cookbook Club（2026-12-16）
-  - LinkedIn 101 with ACCES Employment（2026-12-16）
-  - Word Basics 3: Basic Resumes with Word（2026-12-17）
-  - Coding with Python II（2026-12-17）
-  - The Science of Beauty（2026-12-17）
-  - Excel Basics II（2026-12-21）
-  - Writers Collective of Canada (WCC): Community Writing Workshop（2026-12-23）
-  - The Birth of Modern Forensics – 1910-1940（2026-12-28）
-- 已滿額：
-  - 「Writers Collective of Canada (WCC): Community Writing Workshop」（12/16，僅可候補）
-  - 「Enigmatic Elders Mystery Book Club」（12/17，僅可候補）
-  - 「Word Basics 3: Basic Resumes with Word」（12/17，僅可候補）
-  - 「Coding with Python II」（12/17，僅可候補）
-  - 「The Science of Beauty」（12/17，僅可候補）
-  - 「Google AI Essentials: In Person Learning Circle」（12/18，僅可候補）
-  - 「Wellness Connections: Workshops for Mental Health & Emotional Wellness Part 2」（12/18，僅可候補）
-  - 「Creative Writing Club: Writing Christmas Cards」（12/18，僅可候補）
-  - 「Introduction to Machine Embroidery」（12/21，僅可候補）
-  - 「Creative Writing Workshop Group」（12/21，僅可候補）
-  - 「Excel Basics 2: Do More with your Data」（12/22，僅可候補）
+  - Certified Quality Auditor training（2026-12-16）
+  - Sanko Speaks（2026-12-16）
+  - AI At Home: No Cloud, No Account（2026-12-16）
+  - Writers Collective of Canada (WCC): Community Writing Workshop（2026-12-16）
+  - "Writing a Novel When You Don't Have Time to Write a Novel" with Heather Babcock（2026-12-16）
+  - Northern District Book Club—Evenings（2026-12-16）
+  - The Delicious and Surprising History of The Dining Room: Author Talk with John Ota（2026-12-16）
+  - How Do AIs "Think"? And Why They Get Things Wrong（2026-12-17）
+  - Learn to Interview Like You Belong There（2026-12-17）
+  - Coding with Python III（2026-12-17）
+  - Gerrard/Ashdale Book Club（2026-12-17）
+  - Google Sheets: An Introduction（2026-12-18）
+  - AI, Our Community and What Happens Next（2026-12-19）
+  - The SciFi and Fantasy Book Club（2026-12-19）
+  - Improv For Wellness & Belonging（2026-12-21）
+  - S. Walter Stewart Fiction Book Club（2026-12-21）
+  - Community Writing Workshop（2026-12-22）
+  - Introduction to Python（2026-12-22）
+  - Leaside Non-Fiction Book Club（2026-12-23）
 - 待確認：
   - PE300 – Journey to P.Eng 2026-12 場次官網尚未刊登（每月最後週三規律推算，報名前請再確認）
-- 本輪確認免費場次：ASQ 3 場、OSPE 1 場、OACETT 0 場；圖書館 TPL 21 場、Mississauga 0 場、LPL 0 場。
+- 本輪確認免費場次：ASQ 2 場、OSPE 2 場、OACETT 0 場；圖書館 TPL 5 場、Mississauga 0 場、LPL 0 場。
 
-## 只看免費：3 場 ASQ ＋ 1 場 OSPE ＋ 0 場 OACETT ＋ 0 場 CTTAM ＋ 1 項補充資源
+## 只看免費：2 場 ASQ ＋ 2 場 OSPE ＋ 0 場 OACETT ＋ 0 場 CTTAM ＋ 1 項補充資源
 
 ### ASQ
 
-#### 1. 「Certified Quality Auditor training」
-
-- 時間：12/16（三）13:00–17:00 美東
-- 費用：免費（詳情頁逐字：「r Certified Quality Auditor training at no cost, with the 1st cohort beginning Thursday December 10th 2026」）
-- 地點：線上
-- 一句話說明：Certified Quality Auditor training - American Society for Quality Skip main navigation (Press Enter).
-- 連結：https://my.asq.org/events/event-description?CalendarEventKey=90c78813-38dc-4824-bb7b-01a23d144ecb&CommunityKey=28f5f3d8-9522-4fe2-b871-01867250edd1&Home=%2fevents%2fcalendar
-- 為什麼相關：主題相關；相關性medium。
-
-#### 2. 「Better Systems, Better Results: What is a Quality Management System & What it Means for You」
+#### 1. 「Better Systems, Better Results: What is a Quality Management System & What it Means for You」
 
 - 時間：1/5（二）18:30–20:00 美東
 - 費用：免費（詳情頁逐字：「is no charge for this session, event is free to attend. Sales & marketing prohibited, for educational & profession」）
@@ -86,7 +51,7 @@
 - 連結：https://my.asq.org/events/event-description?CalendarEventKey=138c6712-7366-4b80-b415-01a0b0961333&CommunityKey=28f5f3d8-9522-4fe2-b871-01867250edd1&Home=%2fevents%2fcalendar
 - 為什麼相關：高相關；相關性high。
 
-#### 3. 「How to Be a Quality Professional」
+#### 2. 「How to Be a Quality Professional」
 
 - 時間：1/27（三）19:45–21:30 美東
 - 費用：免費（詳情頁逐字：「Topic: How to Be a Quality Professional Cost: Free and open to all Note: Thursday 5:45 pm to 7:15 pm US-MT mee」）
@@ -107,73 +72,25 @@
 - 為什麼相關：OSPE 活動；相關性medium。
 - 備註：會員價需登入購物車確認是否為 $0
 
+#### 2. 「Human Risk Management for Engineers: Stopping AI-Enabled Phishing and Social Engineering」
+
+- 時間：1/28（四）12:00–13:00 美東
+- 費用：會員免費待登入確認（詳情頁逐字：「Member Price: $0.00 (Please log in to see Member pricing. Price will automatically update in your c」）
+- 地點：線上
+- 一句話說明：Outcomes / Key Takeaways Explain why people, not tools, are the primary entry point for attacks on engineering firms…
+- 連結：https://members.ospe.on.ca/event/human-risk-management-for-engineers-stopping-ai-enabled-phishing-and-social-engineering/
+- 為什麼相關：OSPE 活動；相關性high。
+- 備註：會員價需登入購物車確認是否為 $0
+
 ## 圖書館活動（GitHub Actions 本輪直掃）
 
 TPL、Mississauga、LPL 三來源皆已掃描。TPL 活動皆免費（圖書館活動原則；詳情頁多未顯示費用，其中明文標示免費者附逐字證據）。名額數字為查詢當下，隨時可能變動。
 
 ### TPL
 
-#### AI／科技
-
-##### 1. 「AI At Home: No Cloud, No Account」
-
-- 時間：12/16（三）18:00–20:00
-- 費用：免費（Free registration required）
-- 地點：實體，North York Central Library
-- 一句話說明：What if your AI didn't need the internet at all: no subscription, no one recording what you type?
-- 連結：https://tpl.bibliocommons.com/v2/events/6a9b51cb1c197d11325d708b
-
-##### 2. 「How Do AIs "Think"? And Why They Get Things Wrong」
-
-- 時間：12/17（四）14:00–16:00
-- 費用：免費（Free registration required）
-- 地點：實體，North York Central Library
-- 一句話說明：How does a machine actually "think"?
-- 連結：https://tpl.bibliocommons.com/v2/events/6a9b51cdaafa61002961b2ad
-
-##### 3. 「Coding with Python III」
-
-- 時間：12/17（四）18:00–20:00
-- 費用：免費（Free registration required）
-- 地點：實體，Gerrard/Ashdale
-- 一句話說明：Python is an open source programming language that is used for creating web applications, web content, mathematics and…
-- 連結：https://tpl.bibliocommons.com/v2/events/6af5fc9eec8cc5003a237b6d
-
-##### 4. 「AI, Our Community and What Happens Next」
-
-- 時間：12/19（六）14:00–16:00
-- 費用：免費（Free registration required）
-- 地點：實體，North York Central Library
-- 一句話說明：Twelve weeks of making, testing, and learning.
-- 連結：https://tpl.bibliocommons.com/v2/events/6a9b51d02dac6e0037243876
-
-##### 5. 「Introduction to Python」
-
-- 時間：12/22（二）18:00–20:00
-- 費用：免費（Free registration required）
-- 地點：實體，Evelyn Gregory
-- 一句話說明：You will learn how python code works and given time to practice.
-- 連結：https://tpl.bibliocommons.com/v2/events/6af3730022b92c0041a8e24c
-
 #### 健康
 
-##### 6. 「Sanko Speaks」
-
-- 時間：12/16（三）17:00–20:00
-- 費用：免費（Free registration required）
-- 地點：實體，Malvern
-- 一句話說明：A free, culturally affirming drop-in program for adults that promotes mental wellness through creative activities,…
-- 連結：https://tpl.bibliocommons.com/v2/events/6a987af8e1fb8f13578ba60a
-
-##### 7. 「Improv For Wellness & Belonging」
-
-- 時間：12/21（一）18:00–20:00
-- 費用：免費（圖書館活動原則）
-- 地點：實體，St. Clair/Silverthorn
-- 一句話說明：Laughter is good for the soul!
-- 連結：https://tpl.bibliocommons.com/v2/events/6afb9533ec8cc5003a2474a4
-
-##### 8. 「Health Support Table with SCHC」
+##### 1. 「Health Support Table with SCHC」
 
 - 時間：12/29（二）13:00–16:00
 - 費用：免費（圖書館活動原則）
@@ -183,89 +100,15 @@ TPL、Mississauga、LPL 三來源皆已掃描。TPL 活動皆免費（圖書館�
 
 #### 文學／寫作／閱讀
 
-##### 9. 「Writers Collective of Canada (WCC): Community Writing Workshop」
+##### 2. 「Writers Collective of Canada (WCC): Community Writing Workshop」
 
-- 時間：12/16（三）18:00–20:00
+- 時間：12/23（三）18:30–20:00
 - 費用：免費（Free registration required）
-- 地點：實體（分館待確認）
+- 地點：實體，Bloor/Gladstone
 - 一句話說明：Experience the transformative power of writing in an inclusive space!
-- 連結：https://tpl.bibliocommons.com/v2/events/6adfadf2e06996003a860e6a
-- 備註：每週重複系列，本輪僅列首場
+- 連結：https://tpl.bibliocommons.com/v2/events/6ae4fc01901b02002cc63eb5
 
-##### 10. 「"Writing a Novel When You Don't Have Time to Write a Novel" with Heather Babcock」
-
-- 時間：12/16（三）19:00–20:00
-- 費用：免費（圖書館活動原則）
-- 地點：實體，Wychwood
-- 一句話說明：While writing her debut novel Filthy Sugar (Inanna Publications, published Spring 2020), Heather Babcock was working…
-- 連結：https://tpl.bibliocommons.com/v2/events/6af5d24e6d7b4d002c6713d9
-
-##### 11. 「Northern District Book Club—Evenings」
-
-- 時間：12/16（三）19:00–20:00
-- 費用：免費（圖書館活動原則）
-- 地點：實體（分館待確認）
-- 一句話說明：Join us for a friendly, spirited discussion of a different book on the third Wednesday of each month.
-- 連結：https://tpl.bibliocommons.com/v2/events/6a5f86437b79214226aa1377
-
-##### 12. 「The Delicious and Surprising History of The Dining Room: Author Talk with John Ota」
-
-- 時間：12/16（三）19:00–20:00
-- 費用：免費（圖書館活動原則）
-- 地點：實體，Deer Park
-- 一句話說明：John Ota presents​ and discusses his book The Dining Room .
-- 連結：https://tpl.bibliocommons.com/v2/events/6a8705bbdb86e4004d867404
-
-##### 13. 「Gerrard/Ashdale Book Club」
-
-- 時間：12/17（四）19:00–20:00
-- 費用：免費（Free registration required）
-- 地點：實體（分館待確認）
-- 一句話說明：The Gerrard/Ashdale book club meets once a month to discuss a variety of books including fiction, nonfiction, and…
-- 連結：https://tpl.bibliocommons.com/v2/events/6afdd87f08e64c003ab94399
-
-##### 14. 「Google Sheets: An Introduction」
-
-- 時間：12/18（五）14:00–15:30
-- 費用：免費（Free registration required）
-- 地點：實體，Morningside
-- 一句話說明：Learn how Google Sheets can be a useful free tool when you don't have access to Microsoft Excel.
-- 連結：https://tpl.bibliocommons.com/v2/events/6b00e705ec8cc5003a258594
-
-##### 15. 「The SciFi and Fantasy Book Club」
-
-- 時間：12/19（六）14:30–16:00
-- 費用：免費（圖書館活動原則）
-- 地點：實體，Lillian H. Smith
-- 一句話說明：Join us for the book club hosted by The Merril Collection of Science Fiction, Speculation & Fantasy.
-- 連結：https://tpl.bibliocommons.com/v2/events/6aadab0d2f069c092b98db75
-
-##### 16. 「S. Walter Stewart Fiction Book Club」
-
-- 時間：12/21（一）19:00–20:00
-- 費用：免費（圖書館活動原則）
-- 地點：實體，S. Walter Stewart
-- 一句話說明：Join us for a lively discussion in a friendly atmosphere each month.
-- 連結：https://tpl.bibliocommons.com/v2/events/69a5ea0e6724c63d00f63ed5
-
-##### 17. 「Community Writing Workshop」
-
-- 時間：12/22（二）17:30–19:30
-- 費用：免費（圖書館活動原則）
-- 地點：實體（分館待確認）
-- 一句話說明：Experience the transformative power of writing in an inclusive space!
-- 連結：https://tpl.bibliocommons.com/v2/events/6a3d8305f0a66233671b0e44
-- 備註：每週重複系列，本輪僅列首場
-
-##### 18. 「Leaside Non-Fiction Book Club」
-
-- 時間：12/23（三）10:00–11:00
-- 費用：免費（圖書館活動原則）
-- 地點：實體，Leaside
-- 一句話說明：Drop in and expand your mind with Leaside's monthly book club.
-- 連結：https://tpl.bibliocommons.com/v2/events/6ae22d0efee2d21deb2667db
-
-##### 19. 「Seniors' Social - Silent Book Club」
+##### 3. 「Seniors' Social - Silent Book Club」
 
 - 時間：12/29（二）14:00–15:00
 - 費用：免費（圖書館活動原則）
@@ -273,7 +116,7 @@ TPL、Mississauga、LPL 三來源皆已掃描。TPL 活動皆免費（圖書館�
 - 一句話說明：Calling all older adults!
 - 連結：https://tpl.bibliocommons.com/v2/events/6b00e7f3d164f314d93d23f7
 
-##### 20. 「Book Club: Butter Honey Pig Bread」
+##### 4. 「Book Club: Butter Honey Pig Bread」
 
 - 時間：12/29（二）16:00–17:00
 - 費用：免費（Free registration required）
@@ -281,15 +124,13 @@ TPL、Mississauga、LPL 三來源皆已掃描。TPL 活動皆免費（圖書館�
 - 一句話說明：An intergenerational saga about three Nigerian women: a novel about food, family, and forgiveness.
 - 連結：https://tpl.bibliocommons.com/v2/events/6b04dcc1ec8cc5003a26372d
 
-#### 職涯發展
+##### 5. 「Community Writing Workshop」
 
-##### 21. 「Learn to Interview Like You Belong There」
-
-- 時間：12/17（四）14:30–15:30
-- 費用：免費（Free registration required）
-- 地點：線上
-- 一句話說明：Join one of TPL's Career Coaches in Residence, Jermaine L Murray on an engaging discussion about effective approaches…
-- 連結：https://tpl.bibliocommons.com/v2/events/6b05b6fa45248f0033af8be6
+- 時間：12/29（二）17:30–19:30
+- 費用：免費（圖書館活動原則）
+- 地點：實體（分館待確認）
+- 一句話說明：Experience the transformative power of writing in an inclusive space!
+- 連結：https://tpl.bibliocommons.com/v2/events/6a3d8305f0a66233671b0e45
 
 ### Mississauga 圖書館
 
@@ -301,17 +142,7 @@ TPL、Mississauga、LPL 三來源皆已掃描。TPL 活動皆免費（圖書館�
 
 ### 圖書館已排除（僅列備查）
 
-- 「Writers Collective of Canada (WCC): Community Writing Workshop」（12/16）：已滿額，僅可候補。
-- 「Enigmatic Elders Mystery Book Club」（12/17）：已滿額，僅可候補。
-- 「Word Basics 3: Basic Resumes with Word」（12/17）：已滿額，僅可候補。
-- 「Coding with Python II」（12/17）：已滿額，僅可候補。
-- 「The Science of Beauty」（12/17）：已滿額，僅可候補。
-- 「Google AI Essentials: In Person Learning Circle」（12/18）：已滿額，僅可候補。
-- 「Wellness Connections: Workshops for Mental Health & Emotional Wellness Part 2」（12/18）：已滿額，僅可候補。
-- 「Creative Writing Club: Writing Christmas Cards」（12/18）：已滿額，僅可候補。
-- 「Introduction to Machine Embroidery」（12/21）：已滿額，僅可候補。
-- 「Creative Writing Workshop Group」（12/21）：已滿額，僅可候補。
-- 「Excel Basics 2: Do More with your Data」（12/22）：已滿額，僅可候補。
+- 無。
 
 ### 補充資源（非排定活動）
 
@@ -325,22 +156,22 @@ TPL、Mississauga、LPL 三來源皆已掃描。TPL 活動皆免費（圖書館�
 
 ### ASQ 會員行事曆深度掃描（GitHub Actions 本輪直掃）
 
-以瀏覽器任務完成 my.asq.org/events/calendar 全量掃描：全程免登入（僅頁首 Log in 連結，未出現登入牆）；最終 67 筆刊登；主題相關去重後 41 場逐場開啟詳情頁核價——3 場確認免費、5 場付費、18 場未標示價格（未標示者不列入免費清單，見查證限制）。確認免費並列入上方清單者：第 1–3 項。以下為同次掃描中確認付費或未標示價格的代表性項目，僅列備查：
+以瀏覽器任務完成 my.asq.org/events/calendar 全量掃描：全程免登入（僅頁首 Log in 連結，未出現登入牆）；最終 78 筆刊登；主題相關去重後 38 場逐場開啟詳情頁核價——2 場確認免費、3 場付費、19 場未標示價格（未標示者不列入免費清單，見查證限制）。確認免費並列入上方清單者：第 1–2 項。以下為同次掃描中確認付費或未標示價格的代表性項目，僅列備查：
 
 - 價格未標示、無法確認免費（故不列入；其中最相關者）：
-  - 「Take the Annual 2027 Audit Division Survey」（12/16）
-  - 「EARLY BIRD SPONSOR | Register to Sponsor the 2027 Audit Division Conference」（12/16）
-  - 「ASQ Section 801 "In Person" Dinner Meeting on Tuesday, 1/12/2027」（12/16）
-  - 「Strategic Leadership Audit: A Simple CHECK Phase to Find Your Leadership Gaps and Fix Them Before Q1」（12/16）
-  - 「Monthly Coffee / Beverage Talk with Pam and Shawn - Supplier Quality KPIs That Matter」（12/17）
-  - 「REMINDER: LV ASQ December IN-PERSON MEETING - THURSDAY, December 17th, Delizioso Italian Grill, 6:30」（12/17）
-  - 「SUPER EARLY BIRD PRICING | ASQ Audit Division Conference Registration」（12/16）
+  - 「EARLY BIRD SPONSOR | Register to Sponsor the 2027 Audit Division Conference」（01/04）
+  - 「SUPER EARLY BIRD PRICING | ASQ Audit Division Conference Registration」（01/04）
   - 「From Automation to Augmentation: Leading the Human-AI Revolution on the Factory Floor」（01/06）
   - 「The Learning Enterprise 2027: Modular Kaizen, Lean, and AI for Government Excellence」（01/08）
+  - 「Mastering the Supply Chain Plan: Data, Execution, & Evolution」（01/11）
+  - 「ASQ Section 801 "In-Person" Dinner Meeting」（01/12）
   - 「01/13/27 ASQ 0511 Section Leadership Committee (SLC) Meeting (0.1 RU)」（01/13）
   - 「01/13/27 ASQ 0511 Member Meeting: 2026 Chair's Report & 2027 Chair's Outlook (Up to 0.2 RU)」（01/13）
   - 「January 2027 SIG (Special Interest Group) Meeting」（01/14）
+  - 「Business Plan or Strategic Plan? ASQ Southeast Florida Section Webinar with Luis Pinate」（01/14）
+  - 「ASQ Webinar - Examples of Aircraft Manufacturing Corrective Action」（01/15）
   - 「January 2027 Member Meeting」（01/20）
+  - 「SESE (SE²) Coffee / Beverage Talk with Pam and Shawn – Monthly Focus: Supplier Excellence」（01/21）
   - 「ASQ Audit Division Annual Business Meeting」（01/21）
   - 「Innovation 2030: Emerging Trends Shaping the Future」（01/21）
   - 「ASQ Philadelphia: Crafting the Perfect Prompt for ChatGPT and AI Tools」（01/26）
@@ -348,35 +179,35 @@ TPL、Mississauga、LPL 三來源皆已掃描。TPL 活動皆免費（圖書館�
 
 ## 已排除（僅列備查，不計入免費）
 
-- 「MQD: Mastering Metrology Webinar Series 2026」（12/16，$200）——付費。
-- 「Take the Annual 2027 Audit Division Survey」（12/16，未標示）——詳情頁未標價，依規則不列為免費。
-- 「EARLY BIRD SPONSOR | Register to Sponsor the 2027 Audit Division Conference」（12/16，未標示）——詳情頁未標價，依規則不列為免費。
-- 「ASQ Certified Six Sigma Black Belt (CSSBB) In Person South Florida (Dec 15-17th, 2026)」（12/16，$100）——付費。
-- 「ASQ Section 801 "In Person" Dinner Meeting on Tuesday, 1/12/2027」（12/16，未標示）——詳情頁未標價，依規則不列為免費。
-- 「ASQ-MQD Mastering Metrology Webinar #6: Thermodynamic Metrology」（12/16，$200）——付費。
-- 「Managing the Stress of Artificial Intelligence」（12/16，$30）——付費。
-- 「Strategic Leadership Audit: A Simple CHECK Phase to Find Your Leadership Gaps and Fix Them Before Q1」（12/16，未標示）——詳情頁未標價，依規則不列為免費。
-- 「Monthly Coffee / Beverage Talk with Pam and Shawn - Supplier Quality KPIs That Matter」（12/17，未標示）——詳情頁未標價，依規則不列為免費。
-- 「REMINDER: LV ASQ December IN-PERSON MEETING - THURSDAY, December 17th, Delizioso Italian Grill, 6:30」（12/17，未標示）——詳情頁未標價，依規則不列為免費。
-- 「SUPER EARLY BIRD PRICING | ASQ Audit Division Conference Registration」（12/16，未標示）——詳情頁未標價，依規則不列為免費。
+- 「MQD: Mastering Metrology Webinar Series 2026」（01/04，$200）——付費。
+- 「EARLY BIRD SPONSOR | Register to Sponsor the 2027 Audit Division Conference」（01/04，未標示）——詳情頁未標價，依規則不列為免費。
+- 「SUPER EARLY BIRD PRICING | ASQ Audit Division Conference Registration」（01/04，未標示）——詳情頁未標價，依規則不列為免費。
 - 「From Automation to Augmentation: Leading the Human-AI Revolution on the Factory Floor」（01/06，未標示）——詳情頁未標價，依規則不列為免費。
 - 「The Learning Enterprise 2027: Modular Kaizen, Lean, and AI for Government Excellence」（01/08，未標示）——詳情頁未標價，依規則不列為免費。
+- 「Mastering the Supply Chain Plan: Data, Execution, & Evolution」（01/11，未標示）——詳情頁未標價，依規則不列為免費。
+- 「ASQ Section 801 "In-Person" Dinner Meeting」（01/12，未標示）——詳情頁未標價，依規則不列為免費。
 - 「01/13/27 ASQ 0511 Section Leadership Committee (SLC) Meeting (0.1 RU)」（01/13，未標示）——詳情頁未標價，依規則不列為免費。
 - 「01/13/27 ASQ 0511 Member Meeting: 2026 Chair's Report & 2027 Chair's Outlook (Up to 0.2 RU)」（01/13，未標示）——詳情頁未標價，依規則不列為免費。
 - 「January 2027 SIG (Special Interest Group) Meeting」（01/14，未標示）——詳情頁未標價，依規則不列為免費。
+- 「Business Plan or Strategic Plan? ASQ Southeast Florida Section Webinar with Luis Pinate」（01/14，未標示）——詳情頁未標價，依規則不列為免費。
+- 「ASQ Webinar - Examples of Aircraft Manufacturing Corrective Action」（01/15，未標示）——詳情頁未標價，依規則不列為免費。
 - 「January 2027 Member Meeting」（01/20，未標示）——詳情頁未標價，依規則不列為免費。
+- 「SESE (SE²) Coffee / Beverage Talk with Pam and Shawn – Monthly Focus: Supplier Excellence」（01/21，未標示）——詳情頁未標價，依規則不列為免費。
 - 「ASQ Audit Division Annual Business Meeting」（01/21，未標示）——詳情頁未標價，依規則不列為免費。
 - 「Innovation 2030: Emerging Trends Shaping the Future」（01/21，未標示）——詳情頁未標價，依規則不列為免費。
 - 「ASQ Philadelphia: Crafting the Perfect Prompt for ChatGPT and AI Tools」（01/26，未標示）——詳情頁未標價，依規則不列為免費。
-- 「2027 CQSDI - Innovate with Purpose: Deliver Quality Without Compromise」（12/16，$595）——付費。
-- 「Certified Supplier Quality Prof. (CSQP) Knowledge Ref. Course March-2027」（12/16，未標示）——詳情頁未標價，依規則不列為免費。
-- 「REGISTRATION OPENS JANUARY 4TH - ASQ Audit Division Conference 2027」（12/16，未標示）——詳情頁未標價，依規則不列為免費。
+- 「2027 CQSDI - Innovate with Purpose: Deliver Quality Without Compromise」（01/04，$595）——付費。
+- 「Certified Supplier Quality Prof. (CSQP) Knowledge Ref. Course March-2027」（01/04，未標示）——詳情頁未標價，依規則不列為免費。
+- 「ASQ Certified Six Sigma Black Belt (CSSBB) In Person South Florida (New Date April 13th to April 15t」（01/04，$100）——付費。
+- 「REGISTRATION OPENS JANUARY 4TH - ASQ Audit Division Conference 2027」（01/04，未標示）——詳情頁未標價，依規則不列為免費。
 - 「Fire Alarm Systems: Design, Installation, Inspection and Testing in Alberta」（01/11，$2173.50）——付費。
 - 「Subsurface Geological Investigations for Engineering, Environment and Resources」（01/14，$1480.50）——付費。
 - 「Writing Effective RFPs & Evaluating Proposals」（01/19，$300）——付費。
 - 「Fire Alarm System Documentation」（01/25，$134.10）——付費。
 - 「Basic Print Reading of Mechanical Drawings」（01/27，$134.10）——付費。
+- 「Design, Specification, and Safety of Industrial Storage Racking Systems」（02/02，$1435.50）——付費。
 - 「Lean Six Sigma Condensed Yellow Belt」（01/12，$50）——付費。
+- 「Competency-Based Assessment (CBA) Workshop for P.Eng. Applicants」（02/03，$350）——付費。
 
 ## CTTAM：本週無新活動
 
@@ -393,6 +224,7 @@ cttam.com 公開網站無活動公告；課程頁僅領導力課（付費）。�
 
 ## 查證限制
 
+- ASQ 詳情頁無可解析日期（1/15/2027 - Upcoming Webinar - AI in Qua），不列入
 - asq.org/conferences 回 403（Cloudflare），本輪未覆蓋
 - CTTAM https://cttam.com/ 抓取失敗：('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
 - CTTAM https://cttam.com/event 抓取失敗：('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))

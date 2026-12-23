@@ -1,17 +1,16 @@
 {
-  "scan_date": "2026-12-16",
-  "window_end": "2027-01-27",
+  "scan_date": "2026-12-23",
+  "window_end": "2027-02-03",
   "assoc_free": 4,
-  "library_free": 21,
-  "new_count": 5,
+  "library_free": 5,
+  "new_count": 3,
   "new_titles": [
-    "Better Systems, Better Results: What is a Quality Management System & What it Means for You",
-    "Finding the Best Recipe Faster: DOE and Bayesian Optimization in Manufacturing",
-    "How to Be a Quality Professional",
+    "Human Risk Management for Engineers: Stopping AI-Enabled Phishing and Social Engineering",
     "Writers Collective of Canada (WCC): Community Writing Workshop",
     "Community Writing Workshop"
   ],
   "failures": [
+    "ASQ 詳情頁無可解析日期（1/15/2027 - Upcoming Webinar - AI in Qua），不列入",
     "asq.org/conferences 回 403（Cloudflare），本輪未覆蓋",
     "CTTAM https://cttam.com/ 抓取失敗：('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
     "CTTAM https://cttam.com/event 抓取失敗：('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
@@ -20,10 +19,10 @@
     "LPL 線上場：頁面已渲染但未見 Virtual／Zoom／Online 字樣，本輪無符合線上活動"
   ],
   "asq_stats": {
-    "listed": 67,
-    "detail_checked": 41,
-    "free": 3,
-    "paid": 5,
-    "unpriced": 18
+    "listed": 78,
+    "detail_checked": 38,
+    "free": 2,
+    "paid": 3,
+    "unpriced": 19
   }
 }
